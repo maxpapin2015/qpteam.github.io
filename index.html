@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QP TEAM — Geometry Dash Tools</title>
+  <meta name="description" content="Official QP TEAM products for Geometry Dash.">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <nav class="nav"><div class="container" style="display:flex;align-items:center;justify-content:space-between">
+    <a class="brand" href="/"><span class="brand-mark">QP</span><span>QP TEAM</span></a>
+    <button class="menu" data-menu aria-label="Menu">☰</button>
+    <div class="nav-links"><a href="#products" data-i18n="navProducts">Products</a><a href="/updates/" data-i18n="navUpdates">Updates</a><a href="/about/" data-i18n="navAbout">About</a></div>
+    <div class="nav-actions"><button class="lang" data-lang="ru">RU</button><button class="lang" data-lang="en">EN</button></div>
+  </div></nav>
+  <main>
+    <section class="hero"><div class="container hero-grid">
+      <div><div class="eyebrow" data-i18n="heroTag">Geometry Dash tools</div><h1>QP <span>TEAM</span></h1><p data-i18n="heroSub">Powerful mods for recording, editor workflows and advanced Geometry Dash customization.</p></div>
+      <div class="hero-logo"><strong>QP</strong></div>
+    </div></section>
+    <section class="section" id="products"><div class="container"><div class="section-head"><div><div class="eyebrow">Products</div><h2>QP TEAM</h2></div></div><div class="products-grid" id="product-grid"></div></div></section>
+  </main>
+  <footer class="footer"><div class="container"><a class="brand" href="/"><span class="brand-mark">QP</span><span>QP TEAM</span></a><span>© 2026 QP TEAM</span></div></footer>
+  <script src="/assets/site.js"></script>
+  <script>
+    fetch("/assets/products.json").then(r=>r.json()).then(products=>{
+      const grid=document.getElementById("product-grid");
+      grid.innerHTML=products.map(p=>{
+        const logo=p.id==="qptool"?'<div class="card-logo">3D</div>':`<div class="card-logo"><img src="/assets/images/${p.id}.png" alt="${p.name}"></div>`;
+        return `<article class="card"><a href="/products/${p.id}/">${`<div class="card-art">${logo}</div>`}</a><div class="card-body"><div class="card-meta"><span>${p.category}</span><span>${QP.dict[QP.lang].version} ${p.version}</span></div><a href="/products/${p.id}/"><h3>${p.name}</h3></a><p>${p.description[QP.lang]}</p><div class="feature-chips">${p.features[QP.lang].slice(0,3).map(f=>`<span>${f}</span>`).join("")}</div><div class="card-actions"><a class="btn btn-secondary" href="/products/${p.id}/" data-i18n="view">View details</a><a class="btn btn-primary" href="/downloads/${p.file}" download="${p.file}" data-i18n="download">Download</a></div></div></article>`;
+      }).join("");
+      QP.setLanguage(QP.lang);
+    });
+  </script>
+</body>
+</html>

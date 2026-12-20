@@ -1,0 +1,62 @@
+[
+  {
+    "id": "qpbot",
+    "name": "QPBOT",
+    "version": "1.2.0",
+    "date": "2026-12-14",
+    "geode": "6.1.0",
+    "gd": "2.2091",
+    "file": "qpteam.qpbot.geode",
+    "size": "3.2 MB",
+    "category": "Macro bot",
+    "releaseTag": "qpbot-v1.2.0",
+    "description": {
+      "ru": "Продвинутый макрос-бот с улучшенной записью, рендером прохождений и визуальными инструментами.",
+      "en": "A focused macro bot with improved recording, replay rendering and visual tools."
+    },
+    "features": {
+      "ru": ["Запись и воспроизведение макросов", "Асинхронный рендер прохождений", "Настройка TPS", "Glass UI", "Визуальные эффекты", "Ножницы, хитбоксы и дополнительные инструменты"],
+      "en": ["Macro recording and playback", "Async replay rendering", "TPS configuration", "Glass UI", "Visual effects", "Hitboxes and additional tools"]
+    }
+  },
+  {
+    "id": "qptool",
+    "name": "QPTOOL",
+    "version": "0.7.0",
+    "date": "2026-12-19",
+    "geode": "6.1.0",
+    "gd": "2.2091",
+    "file": "qpteam.qptool.geode",
+    "size": "3.7 MB",
+    "category": "Editor tools",
+    "releaseTag": "qptool-v0.7.0",
+    "description": {
+      "ru": "Набор инструментов редактора для текста, изображений, GIF, видео и 3D-моделей.",
+      "en": "Editor tools for text, images, GIFs, video and spinning 3D models."
+    },
+    "features": {
+      "ru": ["Собственный текст и шрифты", "Изображения и GIF", "Видео и медиа", "Спиннинг 3D-модели", "Редактирование объектов редактора"],
+      "en": ["Custom text and fonts", "Images and GIFs", "Video and media", "Spinning 3D models", "Editor object editing"]
+    }
+  },
+  {
+    "id": "qphack",
+    "name": "QPHACK",
+    "version": "1.1.0",
+    "date": "2026-12-20",
+    "geode": "6.1.0",
+    "gd": "2.2091",
+    "file": "qpteam.qphack.geode",
+    "size": "3.2 MB",
+    "category": "All-in-one",
+    "releaseTag": "qphack-v1.1.0",
+    "description": {
+      "ru": "Многофункциональное мод-меню с макросами, практикой, визуальными эффектами и безопасным режимом.",
+      "en": "An all-in-one mod menu with macros, practice tools, visuals and Safe Mode."
+    },
+    "features": {
+      "ru": ["Макрос-бот", "Safe Mode", "Визуальные эффекты", "Хитбоксы", "Инструменты практики", "Рендер и лейблы"],
+      "en": ["Macro bot", "Safe Mode", "Visual effects", "Hitboxes", "Practice tools", "Render and labels"]
+    }
+  }
+]
