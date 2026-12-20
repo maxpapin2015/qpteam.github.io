@@ -4,13 +4,13 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>QP TEAM — Geometry Dash Tools</title>
   <meta name="description" content="Official QP TEAM products for Geometry Dash.">
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="./assets/styles.css">
 </head>
 <body>
   <nav class="nav"><div class="container" style="display:flex;align-items:center;justify-content:space-between">
-    <a class="brand" href="/"><span class="brand-mark">QP</span><span>QP TEAM</span></a>
+    <a class="brand" href="./"><span class="brand-mark">QP</span><span>QP TEAM</span></a>
     <button class="menu" data-menu aria-label="Menu">☰</button>
-    <div class="nav-links"><a href="#products" data-i18n="navProducts">Products</a><a href="/updates/" data-i18n="navUpdates">Updates</a><a href="/about/" data-i18n="navAbout">About</a></div>
+    <div class="nav-links"><a href="#products" data-i18n="navProducts">Products</a><a href="./updates/" data-i18n="navUpdates">Updates</a><a href="./about/" data-i18n="navAbout">About</a></div>
     <div class="nav-actions"><button class="lang" data-lang="ru">RU</button><button class="lang" data-lang="en">EN</button></div>
   </div></nav>
   <main>
@@ -20,8 +20,8 @@
     </div></section>
     <section class="section" id="products"><div class="container"><div class="section-head"><div><div class="eyebrow">Products</div><h2>QP TEAM</h2></div></div><div class="products-grid" id="product-grid"></div></div></section>
   </main>
-  <footer class="footer"><div class="container"><a class="brand" href="/"><span class="brand-mark">QP</span><span>QP TEAM</span></a><span>© 2026 QP TEAM</span></div></footer>
-  <script src="/assets/site.js"></script>
+  <footer class="footer"><div class="container"><a class="brand" href="./"><span class="brand-mark">QP</span><span>QP TEAM</span></a><span>© 2026 QP TEAM</span></div></footer>
+  <script src="./assets/site.js"></script>
   <script>
     fetch("/assets/products.json").then(r=>r.json()).then(products=>{
       const grid=document.getElementById("product-grid");
